@@ -260,7 +260,7 @@ class Seq2SeqLMActorCriticPolicy(LMActorCriticPolicy, ActorCriticWarmStartMixin)
         self,
         obs: TensorDict,
         action: torch.tensor,
-        model_kwarpast_model_kwargsgs: Dict[str, Any] = None,
+        past_model_kwargs: Dict[str, Any] = None,
     ) -> RefPolicyOutput:
         # Temp workaround for Seq2seq policy
         past_model_kwargs = None
